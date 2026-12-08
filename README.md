@@ -1,67 +1,52 @@
-# Hi, I’m Sahil Darji
+# Hi, I'm Sahil Darji 👋
 
-AI-focused software engineer passionate about building scalable developer platforms, autonomous engineering systems, and next-generation Laravel tooling.
+### Founding Engineer at [LaraCopilot](https://laracopilot.com) · Solution Architect
 
-Founding Developer at [LaraCopilot](https://laracopilot.com)
+I build **AI agents that ship production Laravel code** — and the cloud infrastructure they run on. Ten years building software, now focused end-to-end on AI systems: the agent pipeline, the review gates, and the guardrails that keep AI-written code at a standard you'd approve in review.
 
----
-
-## Currently Building
-
-### [LaraCopilot](https://laracopilot.com)
-
-The world’s first Laravel-native AI engineer built to generate production-ready Laravel applications, admin panels, developer workflows, and modern AI-assisted development experiences.
-
-Building intelligent systems that help developers move from idea to deployment faster with clean architecture, automation, and Laravel best practices at the core.
-
-Also focused on:
-
-* AI-powered developer productivity platforms
-* Autonomous engineering workflows and AI agents
-* Modern SaaS infrastructure and scalable application architecture
-* AI-assisted coding experiences and developer tooling
+🔭 Currently turning a prompt into a deployed Laravel application at **LaraCopilot**
+🧠 Designing context systems, evals, and guardrails for production agent workflows
+☁️ Multi-tenant SaaS on AWS & Kubernetes · zero-downtime deploys
+🌐 More at **[sahildarji.com](https://sahildarji.com)**
 
 ---
 
-## Areas of Interest
+## 🚀 Featured Work
 
-* Multi-Agent AI Systems
-* AI-Powered Developer Platforms
-* Laravel Ecosystem Innovation
-* Autonomous AI Engineering
-* AI Coding Agents & IDE Extensions
-* Developer Experience Engineering
-* Workflow Automation
-* Scalable SaaS Architecture
-* Cloud Infrastructure & DevOps
+| Project | What it does |
+| --- | --- |
+| **[LaraCopilot](https://laracopilot.com)** | AI development platform that takes a Laravel feature from prompt to production — scaffolds, writes, refactors, and deploys, with a developer reviewing every step. |
+| **[laravel-db-auditor](https://github.com/vcian/laravel-db-auditor)** ⭐ 285+ | Audits a MySQL schema against database standards and adds the missing constraints. |
+| **[pulse-docker-monitor](https://github.com/vcian/pulse-docker-monitor)** ⭐ 34+ | Live Docker container stats as a Laravel Pulse dashboard card. |
+| **[pr-review-action](https://github.com/sahildarji29/pr-review-action)** | A GitHub Action that reviews PRs with an LLM — reads whole files, remembers earlier rounds, comments inline. |
+| **[laravel-security-hardening](https://github.com/sahildarji29/laravel-security-hardening)** | An AI agent skill that hardens Laravel apps: authorization, XSS, SQL injection, CSRF, rate limiting. |
 
 ---
 
-## Skills
+## 🛠️ Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=php,laravel,js,ts,react,tailwind,nodejs,mysql,redis,docker,aws,nginx)](https://skillicons.dev)
+**AI & Agents** — AI Systems Engineering · Agentic Workflows · MCP · Evals · Claude / OpenAI
+**Architecture** — Solution Architecture · Distributed Systems · Scalable Design · API Design
+**Cloud & Infra** — AWS · Kubernetes · Docker · Terraform · CI/CD
+**Languages & Frameworks** — PHP · Laravel · TypeScript · React · Node.js · Python
 
----
-
-## Tech Stack & Expertise
-
-* Laravel & PHP Architecture
-* AI Agent Orchestration Systems
-* React & TypeScript Applications
-* Tailwind CSS & Modern UI Systems
-* Redis, Queues & Event-Driven Architectures
-* Docker, AWS & Cloud Infrastructure
-* AI Integrations & Automation
-* Monaco Editor & WebContainers
-* Scalable API & Backend Systems
-* CI/CD & DevOps Engineering
+[![My Skills](https://skillicons.dev/icons?i=php,laravel,ts,js,react,nodejs,python,mysql,redis,docker,kubernetes,aws,terraform,nginx)](https://skillicons.dev)
 
 ---
 
-## Connect
+## 📊 GitHub Stats
 
-* [LinkedIn](https://www.linkedin.com/in/sahil-darji/)
-* [X](https://x.com/sahildarz)
-* Open Source & AI Engineering
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahildarji29&show_icons=true&hide_border=true&count_private=true" alt="Sahil's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahildarji29&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
 
-> Building the future of AI-powered software engineering with Laravel at the core.
+---
+
+## 🤝 Connect
+
+[![Website](https://img.shields.io/badge/Website-sahildarji.com-111?style=flat&logo=firefox&logoColor=white)](https://sahildarji.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahil-darji/)
+[![X](https://img.shields.io/badge/X-000?style=flat&logo=x&logoColor=white)](https://x.com/sahildarz)
+
+> Building the future of AI-powered software engineering, with Laravel at the core.
